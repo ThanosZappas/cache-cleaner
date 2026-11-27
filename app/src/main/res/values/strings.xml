@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cache Cleaner</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="clean">Clean</string>
+    <string name="done">Done</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="allow">Allow</string>
+    <string name="allow_access">Allow access</string>
+    <string name="open_app_settings">App settings</string>
+    <string name="nothing_found">Nothing found</string>
+
+    <!-- Home -->
+    <string name="home_can_be_cleaned">can be cleaned</string>
+    <string name="home_scanning">Scanning…</string>
+    <string name="home_cleaning">Cleaning…</string>
+    <string name="home_freed">freed</string>
+    <string name="home_all_clean">All clean</string>
+    <string name="home_nothing">Nothing to clean right now</string>
+    <string name="freed_amount">Freed %1$s</string>
+    <string name="next_clean">Next scheduled clean: %1$s</string>
+    <string name="next_clean_due">A scheduled clean is due and will run when Android allows it</string>
+    <string name="storage_card_title">Find more junk</string>
+    <string name="storage_card_body">Allow All files access to find temporary files, thumbnails, logs, empty folders and old APKs in your storage. Nothing leaves your phone: this app has no internet access.</string>
+    <string name="confirm_title">Delete these too?</string>
+    <string name="confirm_note">You can turn these categories off in Categories.</string>
+
+    <plurals name="plus_empty_folders">
+        <item quantity="one">+ %d empty folder</item>
+        <item quantity="other">+ %d empty folders</item>
+    </plurals>
+    <plurals name="folders_removed">
+        <item quantity="one">%d empty folder removed</item>
+        <item quantity="other">%d empty folders removed</item>
+    </plurals>
+    <plurals name="items_failed">
+        <item quantity="one">%d item couldn’t be deleted</item>
+        <item quantity="other">%d items couldn’t be deleted</item>
+    </plurals>
+    <plurals name="confirm_apks">
+        <item quantity="one">%d APK whose app is already installed (or that is broken):</item>
+        <item quantity="other">%d APKs whose apps are already installed (or that are broken):</item>
+    </plurals>
+    <plurals name="confirm_folders">
+        <item quantity="one">%d empty folder</item>
+        <item quantity="other">%d empty folders</item>
+    </plurals>
+
+    <!-- Categories -->
+    <string name="categories_selected">Selected: %1$s</string>
+    <string name="cat_app_cache">App caches</string>
+    <string name="cat_app_cache_desc">Temporary data apps keep to load faster. Apps rebuild it when needed.</string>
+    <string name="cat_temp">Temporary files</string>
+    <string name="cat_temp_desc">.tmp and .temp files, and cache folders in shared storage.</string>
+    <string name="cat_thumbnails">Thumbnails</string>
+    <string name="cat_thumbnails_desc">Preview images in .thumbnails folders. Galleries recreate them.</string>
+    <string name="cat_empty_folders">Empty folders</string>
+    <string name="cat_empty_folders_desc">Folders with nothing in them. Standard folders like DCIM and Download are kept. Asks before deleting.</string>
+    <string name="cat_apks">Leftover APKs</string>
+    <string name="cat_apks_desc">Installers in Download for apps already installed at the same or a newer version, and broken APK files. Asks before deleting.</string>
+    <string name="cat_logs">Log files</string>
+    <string name="cat_logs_desc">.log files that apps left in shared storage.</string>
+    <string name="size_all_apps">%1$s · all apps</string>
+    <string name="size_this_app">%1$s · this app only</string>
+    <string name="size_and_files">%1$s · %2$s</string>
+    <plurals name="file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="folder_count">
+        <item quantity="one">%d folder</item>
+        <item quantity="other">%d folders</item>
+    </plurals>
+
+    <string name="storage_needed">Needs All files access</string>
+    <string name="storage_needed_body">Android only lets cleaners read shared storage with this permission.</string>
+    <string name="shizuku_needed">Needs Shizuku</string>
+    <string name="shizuku_needed_body">Android doesn’t let apps clear other apps’ caches. Shizuku is a free app that allows it safely. Without it, only this app’s own cache is cleaned.</string>
+    <string name="shizuku_setup">Set up Shizuku</string>
+    <string name="shizuku_not_running">Shizuku isn’t running</string>
+    <string name="shizuku_not_running_body">Start it in the Shizuku app. On most phones it has to be started again after every reboot.</string>
+    <string name="shizuku_open">Open Shizuku</string>
+    <string name="shizuku_outdated">Shizuku needs an update</string>
+    <string name="shizuku_outdated_body">This version is too old. Install Shizuku 11 or newer.</string>
+    <string name="shizuku_permission">Allow Cache Cleaner in Shizuku</string>
+    <string name="shizuku_permission_body">Shizuku is running. Give Cache Cleaner access to clear other apps’ caches.</string>
+    <string name="shizuku_authorize">Authorize</string>
+    <string name="shizuku_denied">Shizuku access denied</string>
+    <string name="shizuku_denied_body">Allow Cache Cleaner in the Shizuku app’s list of authorized apps.</string>
+    <string name="usage_needed">Needs Usage access</string>
+    <string name="usage_needed_body">Shizuku is ready. Usage access lets the app measure other apps’ caches, so it only shows real numbers.</string>
+
+    <!-- Schedule -->
+    <string name="schedule_subtitle">Clean automatically in the background</string>
+    <string name="schedule_mode_off">Off</string>
+    <string name="schedule_mode_daily">Daily</string>
+    <string name="schedule_mode_custom">Custom</string>
+    <string name="schedule_off_hint">No scheduled cleans. Choose Daily or Custom to set one up.</string>
+    <string name="schedule_time">Time</string>
+    <string name="schedule_date">Date</string>
+    <string name="schedule_repeat">Repeat</string>
+    <string name="schedule_pick_time">Select time</string>
+    <string name="schedule_in_past">This time has passed. Pick a later date or time, or a repeat.</string>
+    <string name="schedule_notify">Notify when a scheduled clean finishes</string>
+    <string name="schedule_notes">Times are approximate: Android may delay background work to save battery. Scheduled cleans skip APKs and empty folders, because those need your confirmation.</string>
+    <string name="repeat_none">Don’t repeat</string>
+    <string name="repeat_12h">Every 12 hours</string>
+    <string name="repeat_daily">Every day</string>
+    <string name="repeat_3d">Every 3 days</string>
+    <string name="repeat_weekly">Every week</string>
+    <string name="repeat_2w">Every 2 weeks</string>
+    <string name="repeat_30d">Every 30 days</string>
+    <string name="bg_restricted_title">Background use is restricted</string>
+    <string name="bg_restricted_body">Android won’t run scheduled cleans while background use is restricted for this app. Allow it in App settings → Battery.</string>
+    <string name="xiaomi_title">Xiaomi, Redmi and POCO phones</string>
+    <string name="xiaomi_body">MIUI and HyperOS can block scheduled cleans. Turn on Autostart for Cache Cleaner, and set its Battery saver to “No restrictions”.</string>
+    <string name="xiaomi_autostart">Autostart</string>
+    <string name="xiaomi_battery">Battery saver</string>
+    <string name="notifications_off">Notifications are off, so you won’t see when a scheduled clean finishes.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel">Scheduled cleans</string>
+    <string name="notif_title">Scheduled clean finished</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic">Wallpaper colors</string>
+    <string name="settings_dynamic_desc">Use colors from your wallpaper instead of Midnight indigo</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="status_allowed">Allowed</string>
+    <string name="status_not_allowed">Not allowed</string>
+    <string name="perm_storage">All files access</string>
+    <string name="perm_storage_desc">Find and delete junk in shared storage</string>
+    <string name="perm_shizuku">Shizuku</string>
+    <string name="perm_shizuku_desc">Clear other apps’ caches</string>
+    <string name="perm_usage">Usage access</string>
+    <string name="perm_usage_desc">Measure other apps’ caches</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Only when a scheduled clean finishes</string>
+    <string name="shizuku_state_not_installed">Not installed</string>
+    <string name="shizuku_state_not_running">Not running</string>
+    <string name="shizuku_state_outdated">Update needed</string>
+    <string name="shizuku_state_needs_permission">Not authorized</string>
+    <string name="shizuku_state_denied">Denied</string>
+    <string name="shizuku_state_ready">Ready</string>
+    <string name="settings_about">About</string>
+    <string name="about_version">Version</string>
+    <string name="about_shizuku_guide">Shizuku setup guide</string>
+    <string name="about_opens_browser">Opens in your browser</string>
+    <string name="about_privacy">No ads, no analytics, no accounts and no internet permission. Everything happens on this device.</string>
+</resources>

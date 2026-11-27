@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+  <title>Cache Cleaner icon</title>
+  <defs>
+    <clipPath id="tile"><path d="M54 18 C80 18 90 28 90 54 C90 80 80 90 54 90 C28 90 18 80 18 54 C18 28 28 18 54 18Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="108" height="108" fill="#1B1F3B"/>
+    <g transform="translate(21.5 20.85) scale(0.65)">
+      <path d="M70 14 L50 44" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+      <path d="M40 42 L58 54 L46 80 C34 78 24 72 18 62 Z" fill="#FFFFFF"/>
+      <path d="M40 42 L58 54 L54 61 L35 49 Z" fill="#8C96F0"/>
+      <path d="M42 58 L34 74 M49 62 L42 78 M36 54 L26 68" stroke="#1B1F3B" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="66" cy="74" r="3" fill="#8C96F0"/>
+      <circle cx="74" cy="66" r="2" fill="#8C96F0"/>
+      <path d="M76 78 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5 Z" fill="#FFFFFF"/>
+    </g>
+  </g>
+</svg>
